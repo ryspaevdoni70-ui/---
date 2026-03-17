@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ky">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жасалма интеллект</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --dark: #1f2937;
+            --accent: #3b82f6;
+            --accent-light: #60a5fa;
+            --text: #374151;
+            --light: #f3f4f6;
+            --white: #ffffff;
+            --border: #e5e7eb;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(180deg, #ffffff 0%, #f0f9ff 100%);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--accent) 100%);
+            color: var(--white);
+            padding: 24px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2em;
+            font-weight: 700;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        header p {
+            font-size: 0.85em;
+            margin: 6px 0 0 0;
+            opacity: 0.85;
+            font-weight: 500;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 25px 20px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section h2 {
+            font-size: 1.5em;
+            font-weight: 700;
+            margin: 0 0 15px 0;
+            color: var(--dark);
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .section#what-is-ai .cards {
+            grid-template-columns: 1fr;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .card .icon {
+            width: 40px;
+            height: 40px;
+            fill: var(--accent);
+        }
+
+        .card h3 {
+            font-size: 1.05em;
+            font-weight: 600;
+            margin: 0;
+            color: var(--dark);
+        }
+
+        .card p {
+            font-size: 0.9em;
+            margin: 0;
+            color: var(--text);
+            line-height: 1.5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px 20px;
+            color: var(--dark);
+            font-size: 0.85em;
+            font-weight: 500;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .section h2 {
+                font-size: 1.5em;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 25px 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.6em;
+            }
+
+            header p {
+                font-size: 0.85em;
+            }
+
+            .section h2 {
+                font-size: 1.2em;
+            }
+
+            .card {
+                padding: 16px;
+            }
+
+            .card h3 {
+                font-size: 1.05em;
+            }
+
+            .card p {
+                font-size: 0.9em;
+            }
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Жасалма интеллект</h1>
+        <p>Келечектүү технология</p>
+    </header>
+
+    <main class="container">
+        <section class="section" id="what-is-ai">
+            <h2>Бул эмне?</h2>
+            <div class="cards">
+                <article class="card">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                    </svg>
+                    <h3>Жасалма интеллект</h3>
+                    <p>Машиналарга адамдар сыяктуу үйрөнүүгө жана ой жүгүртүүгө мүмкүнчүлүк берүүчү технология.
+                        Маалыматтарды анализдеп, чечимдер кабыл алат.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="benefits">
+            <h2>Артыкчылыктар</h2>
+            <div class="cards">
+                <article class="card">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
+                    </svg>
+                    <h3>Жазуу</h3>
+                    <p>Макалаларды жана мазмунду тез түзүп, убакытты сактайт.</p>
+                </article>
+
+                <article class="card">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                    </svg>
+                    <h3>Дизайн</h3>
+                    <p>Графикаларды жана логотиптерди түзөп, дизайнерлерге жардам берет.</p>
+                </article>
+
+                <article class="card">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.1 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" />
+                    </svg>
+                    <h3>Коддоо</h3>
+                    <p>Код жазууга жана отладкагга жардам берет, өнүктүрүүнү тездетет.</p>
+                </article>
+
+                <article class="card">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                    </svg>
+                    <h3>Изилдөө</h3>
+                    <p>Маалыматтарды талдап, паттерндерди табат жана илимий экспериментте жардам берет.</p>
+                </article>
+
+                <article class="card">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z" />
+                    </svg>
+                    <h3>Продуктивдүүлүк</h3>
+                    <p>Тапшырмаларды автоматташтыра, эффективдүүлүктү жогорулатат.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="downsides">
+            <h2>Кемчиликтер</h2>
+            <div class="cards">
+                <article class="card">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z" />
+                    </svg>
+                    <h3>Жумуштарды алмаштыруу</h3>
+                    <p>Жазуу, дизайн жана чыгармачыл профессиялардагы жумуштарды алмаштырышы мүмкүн.</p>
+                </article>
+
+                <article class="card">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                    </svg>
+                    <h3>Маалыматтарды колдонуу</h3>
+                    <p>Башкалардын материалдарын макулдугусуз колдонуп, авторлук укук маселелерин козгойт.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p> &copy; 2026 Жасалма интеллект</p>
+    </footer>
+</body>
+
+</html>
